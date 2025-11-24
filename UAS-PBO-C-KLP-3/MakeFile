@@ -1,0 +1,5 @@
+Compile dulu pake ini
+javac main/*.java model/*.java util/*.java menu/*.java actions/*.java
+
+terus run pake ini
+java main.Aplikasi
